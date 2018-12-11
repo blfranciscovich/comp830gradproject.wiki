@@ -1,4 +1,4 @@
-scijava-jupyter-kernel
+### scijava-jupyter-kernel: https://github.com/scijava/scijava-jupyter-kernel
 Travis branch License Anaconda-Server Badge Anaconda-Server Badge Binder
 scijava-jupyter-kernel aims to be a polyglot Jupyter kernel. It uses the Scijava scripting languages to execute the code in Jupyter client and it's possible to use different languages in the same notebook.
 
